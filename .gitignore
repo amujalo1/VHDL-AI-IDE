@@ -1,0 +1,340 @@
+# VHDL AI IDE - Git Ignore File
+
+# ===================================
+# Operating System Files
+# ===================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===================================
+# IDE and Editor Files
+# ===================================
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains IDEs
+.idea/
+*.swp
+*.swo
+*~
+
+# Vim
+*.swp
+*.swo
+*.tmp
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ===================================
+# Frontend (Node.js/React/Vite)
+# ===================================
+
+# Dependencies
+frontend/node_modules/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/lerna-debug.log*
+
+# Build outputs
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/out/
+
+# Environment variables
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Vite
+frontend/.vite/
+frontend/vite.config.js.timestamp-*
+frontend/vite.config.ts.timestamp-*
+
+# Testing
+frontend/coverage/
+frontend/.nyc_output/
+frontend/test-results/
+frontend/playwright-report/
+frontend/test-results/
+
+# Cache directories
+frontend/.cache/
+frontend/.parcel-cache/
+frontend/.eslintcache
+frontend/.stylelintcache
+
+# Bundle analysis
+frontend/bundle-analyzer-report.html
+frontend/stats.json
+
+# ===================================
+# Backend (Go)
+# ===================================
+
+# Binaries for programs and plugins
+backend/*.exe
+backend/*.exe~
+backend/*.dll
+backend/*.so
+backend/*.dylib
+backend/main
+backend/vhdl-ai-ide
+backend/vhdl-ai-ide.exe
+
+# Test binary, built with `go test -c`
+backend/*.test
+
+# Output of the go coverage tool
+backend/*.out
+backend/coverage.html
+backend/coverage.txt
+
+# Dependency directories
+backend/vendor/
+
+# Go workspace file
+backend/go.work
+backend/go.work.sum
+
+# Air live reload
+backend/tmp/
+backend/.air.toml
+
+# ===================================
+# Database Files
+# ===================================
+
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# Database dumps
+*.sql
+*.dump
+
+# ===================================
+# Logs and Runtime Files
+# ===================================
+
+# Log files
+*.log
+logs/
+backend/logs/
+frontend/logs/
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ===================================
+# Environment and Configuration
+# ===================================
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.staging
+
+# Backend environment files
+backend/.env
+backend/.env.local
+backend/.env.development
+backend/.env.test
+backend/.env.production
+
+# Configuration files with secrets
+config/secrets.yaml
+config/secrets.json
+backend/config/secrets.yaml
+backend/config/secrets.json
+
+# API keys and credentials
+*.key
+*.pem
+*.crt
+*.p12
+credentials.json
+service-account.json
+
+# ===================================
+# Deployment and Infrastructure
+# ===================================
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Kubernetes
+*.kubeconfig
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# ===================================
+# Temporary and Cache Files
+# ===================================
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Cache directories
+.cache/
+.npm/
+.yarn/
+.pnpm-store/
+
+# ===================================
+# AI and ML Files
+# ===================================
+
+# Model files (if storing locally)
+*.model
+*.pkl
+*.h5
+*.pb
+models/
+checkpoints/
+
+# ===================================
+# VHDL Specific Files
+# ===================================
+
+# VHDL simulation files
+*.wlf
+*.vstf
+work/
+transcript
+vsim.wlf
+
+# Xilinx files
+*.xise
+*.ngc
+*.bit
+*.mcs
+*.prm
+*.cfi
+*.ise
+*.xco
+*.gise
+*.fdo
+*.tcl
+*.wcfg
+*.wdb
+
+# Altera/Intel files
+*.qpf
+*.qsf
+*.qws
+*.rpt
+*.summary
+*.done
+*.jdi
+*.pin
+*.sof
+*.pof
+db/
+incremental_db/
+output_files/
+
+# ===================================
+# Documentation Build Files
+# ===================================
+
+# Generated documentation
+docs/_build/
+docs/build/
+site/
+
+# ===================================
+# Backup Files
+# ===================================
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# ===================================
+# Project Specific
+# ===================================
+
+# Build artifacts
+dist/
+build/
+out/
+
+# Generated files
+generated/
+auto-generated/
+
+# Test outputs
+test-results/
+test-reports/
+
+# Performance monitoring
+.performance/
+performance-reports/
+
+# User-specific files
+.user
+*.user
+.personal/

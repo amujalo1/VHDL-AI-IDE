@@ -1,0 +1,49 @@
+version: '3.8'
+
+services:
+  vhdl-ai-ide:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: vhdl-ai-ide
+    ports:
+      - "8081:8081"
+    environment:
+      - SERVER_PORT=8081
+      - SERVER_HOST=0.0.0.0
+      - GIN_MODE=release
+      # AI Provider API Keys (set these in .env file)
+      - AI_GROQ_API_KEY=${GROQ_API_KEY}
+      - AI_CLAUDE_API_KEY=${CLAUDE_API_KEY}
+      - AI_OPENAI_API_KEY=${OPENAI_API_KEY}
+      - AI_GROK_API_KEY=${GROK_API_KEY}
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8081/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # Optional: Nginx reverse proxy for production
+  nginx:
+    image: nginx:alpine
+    container_name: vhdl-ai-ide-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - vhdl-ai-ide
+    restart: unless-stopped
+    profiles:
+      - production
+
+networks:
+  default:
+    name: vhdl-ai-ide-network
